@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attari Classes CI/CD Demo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      color: #1f2937;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      max-width: 720px;
+      width: 100%;
+      padding: 48px 40px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: #6b7280;
+      margin-bottom: 36px;
+    }
+
+    .flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+
+    .step {
+      background: #eff6ff;
+      border: 2px solid #bfdbfe;
+      color: #1e40af;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 20px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    .arrow {
+      color: #3b82f6;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .footer {
+      font-size: 0.85rem;
+      color: #9ca3af;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 20px;
+    }
+
+    @media (max-width: 560px) {
+      .card {
+        padding: 32px 22px;
+      }
+      h1 {
+        font-size: 1.9rem;
+      }
+      .flow {
+        flex-direction: column;
+      }
+      .arrow {
+        transform: rotate(90deg);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Attari Classes</h1>
+    <p class="subtitle">AWS CI/CD Demo</p>
+
+    <div class="flow" aria-label="Deployment pipeline flow">
+      <span class="step">GitHub</span>
+      <span class="arrow" aria-hidden="true">→</span>
+      <span class="step">CodePipeline</span>
+      <span class="arrow" aria-hidden="true">→</span>
+      <span class="step">CodeBuild</span>
+      <span class="arrow" aria-hidden="true">→</span>
+      <span class="step">S3</span>
+    </div>
+
+    <p class="footer">Deployed automatically via AWS CI/CD pipeline</p>
+  </main>
+</body>
+</html>
